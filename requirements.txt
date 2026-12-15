@@ -1,0 +1,18 @@
+# ---------------------------------------------------------------------------
+# Dependensi Robot Pencari Loker (Raspberry Pi 3, Raspberry Pi OS 64-bit)
+# Instal di dalam virtual environment:  pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# Deteksi objek YOLOv11 (otomatis menarik PyTorch). Model best.pt dilatih dengan
+# Ultralytics 8.4.236, jadi versi minimum disamakan agar kompatibel.
+ultralytics>=8.4.236,<9
+
+# OpenCV tanpa GUI: ringan untuk SSH/terminal.
+# CATATAN: ultralytics ikut menarik paket "opencv-python" (versi GUI). Lihat
+# README bagian "Instalasi" untuk langkah menggantinya dengan versi headless.
+opencv-python-headless>=4.8.0
+
+numpy
+
+# Kontrol GPIO - hanya dipasang pada perangkat ARM (Raspberry Pi), dilewati di PC.
+RPi.GPIO>=0.7.1; platform_machine == "aarch64" or platform_machine == "armv7l" or platform_machine == "armv6l"

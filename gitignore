@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Log & keluaran debug
+*.log
+debug_frame.jpg
+debug_*.jpg
+
+# Hasil training / ekspor yang tidak diperlukan di repo
+runs/
+*.onnx
+*.engine
+*.tflite
+*.torchscript
+
+# Catatan: models/best.pt (5,5 MB) SENGAJA ikut di-commit agar robot siap pakai
+# setelah git clone. Folder hasil ekspor NCNN (models/best_ncnn_model/) juga
+# sebaiknya di-commit, supaya Pi tidak perlu mengekspor sendiri.
